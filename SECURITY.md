@@ -1,6 +1,6 @@
 # 安全说明
 
-本说明适用于 [JenkinWoo/sheeridVerify](https://github.com/JenkinWoo/sheeridVerify)。
+本说明适用于
 
 ## 部署与数据
 
