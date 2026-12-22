@@ -1,10 +1,10 @@
-# sheeridVerify · 教学与研究验证流程工作台
+# sheer · 流程工作台
 
 [![Tests](https://github.com/JenkinWoo/sheeridVerify/actions/workflows/ci.yml/badge.svg)](https://github.com/JenkinWoo/sheeridVerify/actions/workflows/ci.yml) [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D22.15-43853d)](https://nodejs.org/) [![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](LICENSE)
 
 **[sheeridVerify](https://github.com/JenkinWoo/sheeridVerify)** 是一个基于 Node.js 的验证流程学习项目，提供本地 Web 工作台、任务队列、浏览器表单交互及 HTTP 状态查询，供学校教学、学术研究和获得授权的流程测试使用。
 
-> **用途说明：** 本项目仅以教学与研究为目的提供。
+> **用途说明：** 本项目研究为目的提供。
 ## 文档导航
 
 - [快速开始](#快速开始)
